@@ -1,0 +1,10 @@
+title       = "cctv"
+baseURL     = "https://cctv-cli.tamnd.com/"
+description = "CCTV (中央电视台) news and programs from the terminal"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/cctv-cli"
